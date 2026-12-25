@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy policy for Rohit Jaiswal — Software Developer">
+    <title>Privacy Policy | Rohit Jaiswal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="privacy-page" data-theme="light">
+
+    <!-- <nav class="nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-container"> -->
+            <!-- <a href="#" class="nav-logo" aria-label="Home">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                </svg>
+                <span>Rohit Jaiswal</span>
+            </a> -->
+            <button style="display: block; margin-left: auto;" class="nav-toggle theme-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle theme" onclick="toggleTheme()">
+                <!-- <span class="hamburger" aria-hidden="true"></span> -->
+                <svg class="icon-sun" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="12" cy="12" r="5"/>
+                    <line x1="12" y1="1" x2="12" y2="3"/>
+                    <line x1="12" y1="21" x2="12" y2="23"/>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                    <line x1="1" y1="12" x2="3" y2="12"/>
+                    <line x1="21" y1="12" x2="23" y2="12"/>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                </svg>
+                <svg class="icon-moon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                </svg>
+            </button>
+            <!-- <ul class="nav-menu" id="nav-menu" role="list">
+                <li><a href="#" class="nav-link">Home</a></li>
+                <li><a href="#" class="nav-link">About</a></li>
+                <li><a href="#" class="nav-link">Projects</a></li>
+                <li><a href="#" class="nav-link">Skills</a></li>
+                <li><a href="#" class="nav-link">Certificates</a></li>
+                <li><a href="#" class="nav-link">Contact</a></li>
+            </ul> -->
+        <!-- </div>
+    </nav> -->
+
+    
+<script>
+    const html = document.documentElement;
+
+    // Load the same theme used by the main portfolio
+    function initializePrivacyTheme() {
+        const savedTheme = localStorage.getItem('portfolio-theme');
+        const prefersDark = window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+        const theme = savedTheme || (prefersDark ? 'dark' : 'light');
+
+        html.setAttribute('data-theme', theme);
+    }
+
+    initializePrivacyTheme();
+
+    // Toggle and save theme
+    function toggleTheme() {
+        const currentTheme = html.getAttribute('data-theme');
+        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+
+        html.setAttribute('data-theme', newTheme);
+        localStorage.setItem('portfolio-theme', newTheme);
+    }
+</script>
+
+
+    <main class="privacy-main">
+    <div class="privacy-container">
+        <div class="privacy-content">
+                <h1 class="text-4xl md:text-5xl font-bold text-text mb-8">Privacy Policy</h1>
+
+                <p class="text-text-muted mb-6">Last updated: December 21, 2026</p>
+
+                <section class="mb-8"><br>
+                    <h2 class="text-2xl font-semibold text-text mb-4">Information We Collect</h2>
+                    <p class="text-text-subtle mb-4">We collect information that you voluntarily provide to us when you use our website. This includes:</p>
+                    <ul class="list-disc list-inside text-text-subtle mb-4">
+                        <li>Personal information such as name, email address, and phone number when you contact us through the contact form.</li>
+                        <li>Usage data such as browser type, IP address, pages visited, and time spent on our site.</li>
+                    </ul>
+                </section>
+
+                <section class="mb-8">
+                    <h2 class="text-2xl font-semibold text-text mb-4">How We Use Your Information</h2>
+                    <p class="text-text-subtle mb-4">We use the information we collect for the following purposes:</p>
+                    <ul class="list-disc list-inside text-text-subtle mb-4">
+                        <li>To respond to your inquiries and provide you with the services you request.</li>
+                        <li>To monitor and analyze the use of our website.</li>
+                        <li>To improve our website and services.</li>
+                    </ul>
+                </section>
+
+                <section class="mb-8">
+                    <h2 class="text-2xl font-semibold text-text mb-4">Cookies</h2>
+                    <p class="text-text-subtle mb-4">We use cookies to enhance your browsing experience. You can choose to accept or decline cookies by modifying your browser settings. Most web browsers automatically accept cookies, but you can usually modify your browser setting to decline cookies if you prefer.</p>
+                </section>
+
+                <section class="mb-8">
+                    <h2 class="text-2xl font-semibold text-text mb-4">Data Retention</h2>
+                    <p class="text-text-subtle mb-4">We retain your information for as long as needed to fulfill the purposes outlined in this privacy policy, unless a longer retention period is required or permitted by law.</p>
+                </section>
+
+                <section class="mb-8">
+                    <h2 class="text-2xl font-semibold text-text mb-4">Your Rights</h2>
+                    <p class="text-text-subtle mb-4">You have the right to:</p>
+                    <ul class="list-disc list-inside text-text-subtle mb-4">
+                        <li>Access your personal data and obtain a copy of it.</li>
+                        <li>Request correction of inaccurate personal data.</li>
+                        <li>Request erasure of your personal data.</li>
+                        <li>Object to processing of your personal data.</li>
+                        <li>Request data portability.</li>
+                    </ul>
+                </section>
+
+                <section class="mb-8">
+                    <h2 class="text-2xl font-semibold text-text mb-4">Changes to This Privacy Policy</h2>
+                    <p class="text-text-subtle mb-4">We may update our privacy policy from time to time. We will notify you of any changes by posting the new privacy policy on this page.</p>
+                </section>
+
+                <footer class="mt-12 pt-8 border-t">
+                    <p class="text-text-subtle">If you have any questions about this privacy policy, please contact us at <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sde.rohitjaiswal@gmail.com" class="underline">sde.rohitjaiswal@gmail.com</a>.</p>
+                </footer>
+            </div>
+        </div>
+    </main>
+
+    <!-- <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-copyright">&copy; 2027 Rohit Jaiswal.</p>
+                <div class="footer-links" role="list" aria-label="Footer links">
+                    <a href="#" class="footer-link">Home</a>
+                    <a href="#" class="footer-link">About</a>
+                    <a href="#" class="footer-link">Projects</a>
+                    <a href="#" class="footer-link">Skills</a>
+                    <a href="#" class="footer-link">Certificates</a>
+                    <a href="#" class="footer-link">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer> -->
+
+</body>
+</html>

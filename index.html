@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Rohit Jaiswal — Software Developer. Projects, skills, and experience.">
+    <title>Rohit Jaiswal | Software Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" aria-label="Home">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                </svg>
+                <span>Rohit Jaiswal</span>
+            </a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+                <span class="hamburger" aria-hidden="true"></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu" role="list">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#currently-learning" class="nav-link">Currently Learning</a></li>
+                <li><a href="#certificates" class="nav-link">Certificates</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" title="Toggle theme">
+                        <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <circle cx="12" cy="12" r="5"/>
+                            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+                        </svg>
+                        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                        </svg>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <p class="hero-greeting" aria-hidden="true">Hi, I'm <span class="highlight">Rohit Jaiswal</span></p>
+                <h1 class="hero-title">Software Developer & <span class="typing-text" aria-live="polite"></span></h1>
+                <p class="hero-description">
+                    <span class="hero-line hero-line--primary">I'm passionate about technology, software development, and exploring new ideas.</span>
+                    <span class="hero-line hero-line--accent">I love learning, building projects, and turning ideas into reality.</span>
+                    <!-- <span class="hero-line hero-line--accent">Always curious, always growing! </span> -->
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                <div class="hero-social" role="list" aria-label="Social links">
+                    <a href="https://github.com/init-rohit-14" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                    <a href="https://linkedin.com/in/initrohit14" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                    <a href="https://leetcode.com/u/rohit-0214/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LeetCode">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M16 3h5v5"/><path d="M8 3H3v5"/><path d="M3 16v5h5"/><path d="M16 16h5v5"/><path d="M9 9h6v6H9z"/>
+                        </svg>
+                    </a>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sde.rohitjaiswal@gmail.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Email">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+                <div class="code-window">
+                    <div class="code-header">
+                        <div class="code-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <span class="code-title">terminal.js</span>
+                    </div>
+                    <pre class="code-content"><code><span class="keyword">const</span> developer = {
+  <span class="property">name</span>: <span class="string">"Rohit Jaiswal"</span>,
+  <span class="property">role</span>: <span class="string">"Software Developer"</span>,
+  <span class="property">stack</span>: [<span class="string">"Javascript"</span>, <span class="string">"React"</span>, <span class="string">"Node.js"</span>, <span class="string">"PostgreSQL"</span>, <span class="string">"Bootstrap"</span>],
+  <span class="property">focus</span>: <span class="string">"Clean code & scalable architecture"</span>
+};
+
+<span class="function">function</span> <span class="function-name">build</span>(<span class="parameter">project</span>) {
+  <span class="keyword">return</span> <span class="string">"🚀 Deployed!"</span>;
+}
+
+<span class="comment">// I grow with every piece of work I create.</span>
+<span class="keyword">console</span>.<span class="function-name">log</span>(<span class="string">"Let's build something great together"</span>);</code></pre>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14M19 12l-7 7-7-7"/>
+            </svg>
+        </div>
+    </header>
+
+    <main>
+        <section class="section" id="about" aria-labelledby="about-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="about-heading" class="section-title">About Me</h2>
+                    <p class="section-subtitle">Get to know me better</p>
+                </header>
+                <div class="about-grid">
+                    <div class="about-content"><br>
+                        <div class="bio-highlight">
+                            <p class="bio-line"><span class="bio-emphasis">Exploring what's possible,</span> questioning what's next,</p>
+                            <p class="bio-line">and building what <span class="bio-emphasis">doesn't exist yet. </span> </p>
+                            <p class="bio-line bio-tagline">Always curious. Always growing. </p>
+                             <!-- <span class="hero-line hero-line--accent">Always curious, always growing! </span> -->
+                        </div>
+                        <div class="about-stats">
+                            <div class="stat">
+                                <span class="stat-number" data-count="5">5</span>
+                                <span class="stat-label">Projects Completed</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" data-value="Fresher">Fresher</span>
+                                <span class="stat-label">Years Experience</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" data-count="3">3</span>
+                                <span class="stat-label">Open Source Contributions</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" data-count="7">7</span>
+                                <span class="stat-label">Technologies Mastered</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-skills-preview">
+                        <h3>Core Competencies</h3><br>
+                        <ul class="competency-list" role="list">
+                            <li>
+                                <span class="competency-icon" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="16 18 22 12 16 6"/>
+                                        <polyline points="8 6 2 12 8 18"/>
+                                    </svg>
+                                </span>
+                                <div>
+                                    <strong>Frontend Development</strong>
+                                    <span>React, Next.js, HTML5</span>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="competency-icon" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="2" y="2" width="20" height="20" rx="2"/>
+                                        <path d="M16 12h-8M12 8v8"/>
+                                    </svg>
+                                </span>
+                                <div>
+                                    <strong>Backend Systems</strong>
+                                    <span>Node.js, Express, REST APIs</span>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="competency-icon" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                    </svg>
+                                </span>
+                                <div>
+                                    <strong>Database & Storage</strong>
+                                    <span>PostgreSQL, MySQL</span>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="competency-icon" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                        <circle cx="9" cy="7" r="4"/>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                                    </svg>
+                                </span>
+                                <div>
+                                    <strong>DevOps & Deployment</strong>
+                                    <span>GitHub, BootStrap, Vercel</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="projects" aria-labelledby="projects-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="projects-heading" class="section-title">Featured Projects</h2>
+                    <p class="section-subtitle">A selection of my recent work</p>
+                </header>
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Projects injected by JS -->
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="skills" aria-labelledby="skills-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="skills-heading" class="section-title">Skills & Technologies</h2>
+                    <p class="section-subtitle">Tools I work with daily</p>
+                </header>
+                <div class="skills-categories">
+                    <div class="skill-category">
+                        <h3>Languages</h3>
+                        <div class="skill-tags" data-category="languages"></div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Frontend</h3>
+                        <div class="skill-tags" data-category="frontend"></div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Backend</h3>
+                        <div class="skill-tags" data-category="backend"></div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Database</h3>
+                        <div class="skill-tags" data-category="database"></div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>DevOps & Tools</h3>
+                        <div class="skill-tags" data-category="devops"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="education" aria-labelledby="education-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="education-heading" class="section-title">Education</h2>
+                    <p class="section-subtitle">Academic background and qualifications</p>
+                </header>
+                <div class="education-grid">
+                    <div class="education-card">
+                        <div class="education-header">
+                            <span class="education-duration">2025 – 2029</span>
+                            <h3 class="education-title">Bachelor of Technology (BTech)</h3>
+                        </div>
+                        <p class="education-school">Chandigarh University (CU), India</p>
+                        <p class="education-major">Computer Science and Technology</p>
+                        <div class="education-details">
+                            <span class="status-badge">Currently Pursuing</span>
+                            <ul class="education-list">
+                                <li><strong>Current Status:</strong> Undergraduate Student</li>
+                                <li><strong>Relevant Coursework:</strong> Computer Networks, Operating Systems, DBMS, Programming, Data Structures.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="education-card">
+                        <div class="education-header">
+                            <span class="education-duration">Passing Year: 2024</span>
+                            <h3 class="education-title">Class XII – Senior Secondary</h3>
+                        </div>
+                        <p class="education-school">St.Xavier's College, Nepal</p>
+                        <p class="education-major">Science (PCM) Stream</p>
+
+                        <div class="education-details">
+                            <ul class="education-list">
+                                <li><strong>Board:</strong> NEB Board</li>
+                                <li><strong>CGPA:</strong> 3.81 / 4.0</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="education-card">
+                        <div class="education-header">
+                            <span class="education-duration">Passing Year: 2021</span>
+                            <h3 class="education-title">Class X – Secondary Education</h3>
+                        </div>
+                        <p class="education-school">Kumudini Kunj Secondary School, Nepal</p>
+                        <div class="education-details">
+                            <ul class="education-list">
+                                <li><strong>Board:</strong> NEB Board</li>
+                                <li><strong>CGPA:</strong> 3.80     / 4.0</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="certificates" aria-labelledby="certificates-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h3 class="section-subtitle"></h3>
+                    <h2 id="certificates-heading" class="section-title">My Achievements and Certifications</h2><br>
+                    <h3 id="certificates-heading" class="section-title">Technical Certificates</h3>
+                </header>
+                <div class="certificates-grid" id="certificates-grid">
+                    <!-- Certificates injected by JS -->
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="currently-learning" aria-labelledby="currently-learning-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="currently-learning-heading" class="section-title">Currently Learning</h2>
+                    <p class="section-subtitle">Skills I'm exploring right now</p>
+                </header>
+                <div class="learning-grid">
+                    <div class="learning-category">
+                        <h3>Artificial Intelligence & Machine Learning</h3>
+                        <ul class="learning-tags">
+                            <li><span class="tag tag--primary">Machine Learning</span></li>
+                            <li><span class="tag tag--secondary">Large Language Models (LLMs)</span></li>
+                            <li><span class="tag tag--secondary">AI Integration using APIs</span></li>
+                            <li><span class="tag tag--secondary">Prompt Engineering</span></li>
+                        </ul>
+                    </div>
+                    <div class="learning-category">
+                        <h3>Full Stack Development</h3>
+                        <ul class="learning-tags">
+                            <li><span class="tag tag--primary">JavaScript</span></li>
+                            <li><span class="tag tag--secondary">React.js</span></li>
+                            <li><span class="tag tag--secondary">Node.js</span></li>
+                            <li><span class="tag tag--secondary">Express.js</span></li>
+                            <li><span class="tag tag--secondary">REST APIs</span></li>
+                        </ul>
+                        </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="contact" aria-labelledby="contact-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="contact-heading" class="section-title">Let's Work Together</h2>
+                    <p class="section-subtitle">Currently open to new opportunities</p>
+                </header>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Get in touch</h3>
+                        <p>I'm always interested in hearing about new projects, opportunities, or just chatting about tech.</p>
+                        <ul class="contact-methods" role="list">
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sde.rohitjaiswal@gmail.com" target="_blank" rel="noopener noreferrer">sde.rohitjaiswal@gmail.com</a>
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                                <span>Kharar, Punjab</span>
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                <span>Available for: Full-Time</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <form class="contact-form" id="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required autocomplete="name" placeholder="Your name">
+                            <span class="form-error" aria-live="polite"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@example.com" required>
+                            <span class="form-error" aria-live="polite"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a topic</option>
+                                <option value="job">Job Opportunity</option>
+                                <option value="freelance">Freelance Project</option>
+                                <option value="collaboration">Collaboration</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span class="form-error" aria-live="polite"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+                            <span class="form-error" aria-live="polite"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                        <p class="form-note">By submitting, you agree to my <a href="privacy.html">privacy policy</a>.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-copyright">&copy; 2027 Rohit Jaiswal.</p>
+                <div class="footer-links" role="list" aria-label="Footer links">
+                    <a href="#home" class="footer-link">Home</a>
+                    <a href="#about" class="footer-link">About</a>
+                    <a href="#projects" class="footer-link">Projects</a>
+                    <a href="#certificates" class="footer-link">Certificates</a>
+                    <a href="#contact" class="footer-link">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast-container" id="toast-container" aria-live="polite" aria-label="Notifications"></div>
+
+    <div class="modal-overlay" id="image-modal" aria-hidden="true" role="dialog" aria-label="Certificate Preview">
+        <div class="modal-image-container">
+            <img id="modal-image" src="" alt="Certificate Preview">
+            <button class="modal-close" id="modal-close-btn">Close</button>
+        </div>
+    </div>
+
+    <!-- <script>
+  // Form submission handler - sends message details via email
+  document.addEventListener('DOMContentLoaded', function() {
+    const contactForm = document.getElementById('contact-form');
+    if (contactForm) {
+      contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const subject = document.getElementById('subject').value || 'General Inquiry';
+        const message = document.getElementById('message').value;
+
+        // Construct mailto URL with form data
+        const subjectEncoded = encodeURIComponent(`Portfolio Inquiry: ${subject}`);
+        const bodyEncoded = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
+
+        // const mailtoLink = `mailto:sde.rohitjaiswal@gmail.com?subject=${subjectEncoded}&body=${bodyEncoded}`;
+
+        // Open email client
+        window.open(mailtoLink, '_blank');
+
+        // Show feedback
+        const submitBtn = contactForm.querySelector('button[type="submit"]');
+        const originalText = submitBtn.textContent;
+        submitBtn.textContent = 'Sending...';
+        submitBtn.disabled = true;
+
+        setTimeout(() => {
+          submitBtn.textContent = originalText;
+          submitBtn.disabled = false;
+        }, 3000);
+      });
+    }
+  }); -->
+<!-- </script> -->
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
